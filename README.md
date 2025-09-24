@@ -223,7 +223,9 @@ This is an open-source specification. We welcome contributions from the communit
 
 ## License
 
-MIT License - See [LICENSE](LICENSE) for details
+Open BSV License - See [LICENSE](LICENSE) for details
+
+This software is licensed exclusively for use on the Bitcoin SV (BSV) blockchain.
 
 ## Contact
 

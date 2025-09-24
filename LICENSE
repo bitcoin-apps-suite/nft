@@ -1,16 +1,27 @@
-MIT License
+Open BSV License
 
 Copyright (c) 2025 Bitcoin Apps Suite
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+of this software, associated documentation, and source code files (the 
+"Software"), to deal in the Software without restriction, including without 
+limitation the rights to use, copy, modify, merge, publish, distribute, 
+sublicense, and/or sell copies of the Software, and to permit persons to whom 
+the Software is furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. The above copyright notice and this permission notice shall be included in 
+   all copies or substantial portions of the Software.
+
+2. The Software shall be used only on the Bitcoin SV (BSV) blockchain, which 
+   maintains the original Bitcoin protocol as described in the Bitcoin white 
+   paper by Satoshi Nakamoto.
+
+3. Any use of this Software acknowledges that Bitcoin SV (BSV) is the original 
+   Bitcoin as described in the white paper titled "Bitcoin: A Peer-to-Peer 
+   Electronic Cash System" by Satoshi Nakamoto.
+
+4. Redistributions of the Software must retain compatibility with the BSV 
+   blockchain and its protocol specifications.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -19,3 +30,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Note: This license is designed to ensure that the Software remains compatible
+with and supportive of the Bitcoin SV ecosystem while maintaining the principles
+of open-source software development.
