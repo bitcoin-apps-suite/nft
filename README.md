@@ -229,5 +229,6 @@ This software is licensed exclusively for use on the Bitcoin SV (BSV) blockchain
 
 ## Contact
 
+- Company: The Bitcoin Corporation LTD (Company No. 16735102)
 - GitHub: [@bitcoin-apps-suite](https://github.com/bitcoin-apps-suite)
 - Website: [bitcoin-os.vercel.app](https://bitcoin-os.vercel.app)

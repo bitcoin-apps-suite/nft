@@ -1,5 +1,7 @@
 # Contributing to NFT File Standard
 
+Copyright © 2025 The Bitcoin Corporation LTD (Company No. 16735102)
+
 Thank you for your interest in contributing to the .nft file standard! This document provides guidelines for contributing to this project.
 
 ## How to Contribute
